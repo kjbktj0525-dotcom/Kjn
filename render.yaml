@@ -2,6 +2,7 @@ services:
   - type: web
     name: bible-archive-ai
     runtime: python
+    plan: free
     buildCommand: echo "Python standard library only"
     startCommand: python server.py
     healthCheckPath: /health
