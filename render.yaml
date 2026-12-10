@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: bible-archive-ai
+    runtime: python
+    buildCommand: echo "Python standard library only"
+    startCommand: python server.py
+    healthCheckPath: /health
+    envVars:
+      - key: OPENAI_API_KEY
+        sync: false
+      - key: BA_API_TOKEN
+        sync: false
+      - key: OPENAI_MODEL
+        value: gpt-4.1-mini
+      - key: ALLOWED_ORIGINS
+        value: https://appassets.androidplatform.net

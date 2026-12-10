@@ -1,0 +1,16 @@
+{
+  "name": "Bible Archive 성경 아카이브",
+  "short_name": "성경 아카이브",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f6f4ee",
+  "theme_color": "#18372e",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
